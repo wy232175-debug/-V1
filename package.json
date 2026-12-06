@@ -1,0 +1,10 @@
+{
+  "name": "award-system",
+  "version": "1.0.0",
+  "description": "敘獎暨活動管理系統(後台 / 玩家 / 公開看板 / LINE)",
+  "main": "server.js",
+  "scripts": { "start": "node --disable-warning=ExperimentalWarning server.js", "test": "node --disable-warning=ExperimentalWarning scripts/smoke.js" },
+  "engines": { "node": ">=22.13" },
+  "license": "UNLICENSED",
+  "private": true
+}
